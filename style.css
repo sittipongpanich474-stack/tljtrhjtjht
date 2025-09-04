@@ -1,0 +1,156 @@
+:root {
+  --nt-yellow: rgb(252, 212, 0);
+  --nt-dark: #1a1a1a;
+  --nt-light-gray: #f5f5f5;
+  --muted: #888;
+  --card-bg: oklab(85.763% -0.02139 0.17435);
+  --border-color: #e0e0e0;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f7;
+  margin: 0;
+  padding: 24px;
+  color: var(--nt-dark);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 880px;
+  margin: 40px auto;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--border-color);
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--nt-dark);
+  font-size: 22px;
+  letter-spacing: 0.3px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.user {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+h2, h3 {
+  margin: 12px 0 16px;
+  color: var(--nt-dark);
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin: 10px 0 6px;
+  font-weight: 500;
+  color: var(--nt-dark);
+}
+
+input[type="text"],
+input[type="password"],
+input[type="file"],
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: #fff;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  background: var(--nt-yellow);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  color: #000;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #f5c700;
+}
+
+button.small {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+button.danger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+button.danger:hover {
+  background: #c0392b;
+}
+
+.upload-form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.upload-form input[type="file"] {
+  flex: 1;
+}
+
+.files {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.files th,
+.files td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+
+  .logo {
+  width: 120px;          /* กำหนดความกว้าง */
+  height: 60px;          /* กำหนดความสูง */
+  background-image: url('/images/logo.png');  /* ใช้ path ที่เข้าถึงได้จากเว็บ */
+  background-size: contain;   /* ปรับให้รูปไม่บิดเบี้ยว */
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+}
